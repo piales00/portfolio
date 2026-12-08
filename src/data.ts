@@ -37,6 +37,20 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'elis',
+    title: 'Elis',
+    window: 'elis',
+    kind: 'NASA Space Apps · datos satelitales',
+    year: '2026',
+    text: 'Un registro de incendios del Perú comparable de 2000 a 2026. Armoniza dos eras de satélites de la NASA, MODIS y VIIRS, para que los años se puedan comparar, siempre con su rango del 90 %. El error anual baja de 334 % con la suma ingenua a 3.8 %, y cada día publica una predicción sellada antes de que existan los datos que la evalúan.',
+    role: 'Equipo Log N + 1',
+    stack: ['Python · DuckDB', 'FastAPI', 'React · MapLibre'],
+    icons: ['python', 'fastapi', 'react'],
+    href: 'https://github.com/piales00/Elis',
+    live: 'https://elis-peru.vercel.app',
+    image: '/img/elis.jpg',
+  },
+  {
     id: 'twinslot',
     title: 'TwinSlot',
     window: 'twinslot',
@@ -87,6 +101,7 @@ export const tree: { dir: string; items: [string, string][] }[] = [
 
 export const log = [
   ['a1f9e03', 'nov 2026', 'Junction 2026 en Espoo, Finlandia, con el equipo Eagle'],
+  ['c4e7b90', '2026', 'Elis en el NASA Space Apps Challenge, con el equipo Log N + 1'],
   ['7c2d41b', '2026', 'DAP Digital Platform llega a producción'],
   ['3be880e', '2026', 'TwinSlot: reslotting explicable con ML'],
   ['e09a7d2', '2025', 'Builder en el ecosistema Stellar Perú'],
