@@ -87,7 +87,7 @@ export default function App() {
           <div className="sec-h" data-r>
             <span className="tag">PROYECTOS</span>
             <h2>~/proyectos</h2>
-            <p>Cuatro cosas que construí. Recórrelas como en ranger: pasa el cursor o usa Tab.</p>
+            <p>Cinco cosas que construí. Recórrelas como en ranger: pasa el cursor o usa Tab.</p>
           </div>
           <Ranger />
         </section>
